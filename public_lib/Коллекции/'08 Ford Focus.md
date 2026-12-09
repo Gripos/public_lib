@@ -35,3 +35,7 @@ tags:
 - Интересные факты:
   - Каст называется `'08 Ford Focus`
   - Ссылки: [Hot Wheels Wiki — '08 Ford Focus](https://hotwheels.fandom.com/wiki/%2708_Ford_Focus)
+
+
+![!](https://i.ebayimg.com/images/g/gSAAAOSwvW5iCnPU/s-l1200.jpg)
+
